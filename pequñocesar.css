@@ -1,0 +1,24 @@
+body {
+    font-family: Arial;
+    text-align: center;
+
+    background-image: url("https://pedidosya.dhmedia.io/image/pedidosya/restaurants/littlecaesars-marzo-logo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.caja {
+    background: rgba(255, 255, 255, 0.9);
+
+    padding: 20px;
+    width: 300px;
+    margin: 50px auto;
+    border-radius: 10px;
+}
+
+input {
+    width: 90%;
+    padding: 8px;
+    margin: 8px;
+}
